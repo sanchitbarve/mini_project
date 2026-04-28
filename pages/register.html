@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub Register</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-brand-panel">
+      <a class="logo" href="../index.html">
+        <svg class="logo-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M4 22 32 10l28 12-28 12L4 22Z" fill="currentColor"/>
+          <path d="M14 29v12c0 7 8 13 18 13s18-6 18-13V29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span>StudyHub</span>
+      </a>
+      <h1>Start Your Structured Learning Journey</h1>
+      <p>Create an account and build skill progress with focused modules.</p>
+    </section>
+
+    <section class="auth-form-panel">
+      <div class="card auth-card">
+        <h2>Create Account</h2>
+        <form id="register-form">
+          <label class="form-label" for="full-name">Full Name</label>
+          <input class="input" id="full-name" type="text" placeholder="Your full name" required>
+
+          <label class="form-label" for="reg-email">Email</label>
+          <input class="input" id="reg-email" type="email" placeholder="you@example.com" required>
+
+          <label class="form-label" for="reg-password">Password</label>
+          <input class="input" id="reg-password" type="password" placeholder="Create password" required>
+
+          <label class="form-label" for="role">Role</label>
+          <select class="input" id="role" required>
+            <option value="">Select role</option>
+            <option>Student</option>
+            <option>Working Professional</option>
+            <option>Competitive Exam Aspirant</option>
+          </select>
+
+          <button class="btn btn-primary btn-block" type="submit">Create Account</button>
+        </form>
+        <p class="auth-foot">Already have an account? <a href="login.html">Login</a></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../app.js"></script>
+</body>
+</html>

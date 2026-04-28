@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub Learning</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="app-page video-learning-page">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="logo" href="../index.html">
+        <svg class="logo-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M4 22 32 10l28 12-28 12L4 22Z" fill="currentColor"/>
+          <path d="M14 29v12c0 7 8 13 18 13s18-6 18-13V29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span>StudyHub</span>
+      </a>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Home</a>
+        <a href="courses.html">My Courses</a>
+        <a href="courses.html">Learning Paths</a>
+        <a href="progress.html">Progress</a>
+        <a href="certification.html">Certificates</a>
+        <a class="active" href="learn.html">Focus Mode</a>
+        <a href="settings.html">Settings</a>
+        <a href="login.html">Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="app-header">
+        <button class="btn btn-outline menu-toggle" type="button" data-sidebar-toggle aria-label="Toggle sidebar">Menu</button>
+        <div>
+          <p class="breadcrumb"><a href="courses.html">Courses</a> / <span id="learn-module-name">Module Name</span> / Lesson 1</p>
+          <h1 id="learn-lesson-title">Module Introduction</h1>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-outline" type="button" data-focus-toggle>Focus Mode</button>
+          <button class="btn btn-secondary" type="button" data-dark-theme-toggle>Cycle Theme</button>
+        </div>
+      </header>
+
+      <section class="learning-layout">
+        <div class="video-panel card">
+            <div class="video-player course-placeholder">
+              <div class="placeholder-text">Study Mode Enabled: Content Loading...</div>
+            </div>
+          <div class="tabs section-gap-top">
+            <div class="tab-list" role="tablist" aria-label="Lesson panels">
+              <button class="tab-button active" type="button" data-tab="notes">Notes</button>
+              <button class="tab-button" type="button" data-tab="resources">Resources</button>
+            </div>
+            <div id="notes-panel-content" class="tab-panel active" id="notes">
+              <ul id="lesson-notes-list">
+                <li>Select a lesson to see notes.</li>
+              </ul>
+            </div>
+            <div class="tab-panel" id="resources">
+              <ul>
+                <li>Download Module PDF</li>
+                <li>Practice Worksheet</li>
+                <li>Reference Material</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <aside class="lesson-sidebar card learning-secondary">
+          <h3>Module Lessons</h3>
+          <ul id="lesson-sidebar-list" class="lesson-list">
+            <!-- Lessons injected here -->
+          </ul>
+
+          <h3 class="section-gap-top">Progress Tracker</h3>
+          <div class="progress-track"><div class="progress-fill" id="learn-progress-bar" style="width: 0%"></div></div>
+          <p><span id="learn-progress-percent">0</span>% Module Completion</p>
+        </aside>
+      </section>
+
+      <section class="learning-actions section-gap-top">
+        <a href="assessment.html" class="btn btn-secondary">Go to Assessment</a>
+        <button class="btn btn-primary" type="button" data-modal-open="completeModal">Mark as Completed</button>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal" id="completeModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <h3>Lesson Completed</h3>
+      <p>Great progress. Your course tracker has been updated.</p>
+      <button class="btn btn-primary" type="button" data-modal-close>Close</button>
+    </div>
+  </div>
+
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="dashboard.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="progress.html">Progress</a>
+    <a href="learn.html" class="active">Focus</a>
+  </nav>
+
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>

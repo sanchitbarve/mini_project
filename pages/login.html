@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub Login</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-brand-panel">
+      <a class="logo" href="../index.html">
+        <svg class="logo-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M4 22 32 10l28 12-28 12L4 22Z" fill="currentColor"/>
+          <path d="M14 29v12c0 7 8 13 18 13s18-6 18-13V29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span>StudyHub</span>
+      </a>
+      <h1>Learn Without Distraction</h1>
+      <p>Structured learning experiences designed for focus and measurable outcomes.</p>
+    </section>
+
+    <section class="auth-form-panel">
+      <div class="card auth-card">
+        <h2>Login</h2>
+        <form id="login-form">
+          <label class="form-label" for="email">Email</label>
+          <input class="input" id="email" type="email" placeholder="you@example.com" required>
+
+          <label class="form-label" for="password">Password</label>
+          <input class="input" id="password" type="password" placeholder="Enter password" required>
+
+          <div class="form-row">
+            <label class="checkbox"><input type="checkbox"> Remember me</label>
+            <a href="#">Forgot Password?</a>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">Login</button>
+        </form>
+        <p class="auth-foot">New to StudyHub? <a href="register.html">Sign Up</a></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../app.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub Assessment</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="app-page">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="logo" href="../index.html">
+        <svg class="logo-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M4 22 32 10l28 12-28 12L4 22Z" fill="currentColor"/>
+          <path d="M14 29v12c0 7 8 13 18 13s18-6 18-13V29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span>StudyHub</span>
+      </a>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Home</a>
+        <a href="courses.html">My Courses</a>
+        <a href="courses.html">Learning Paths</a>
+        <a href="progress.html">Progress</a>
+        <a href="certification.html">Certificates</a>
+        <a href="learn.html">Focus Mode</a>
+        <a href="settings.html">Settings</a>
+        <a href="login.html">Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="app-header">
+        <button class="btn btn-outline menu-toggle" type="button" data-sidebar-toggle aria-label="Toggle sidebar">Menu</button>
+        <h1>Assessment</h1>
+      </header>
+
+      <section id="assessment-container" class="card assessment-card">
+        <div class="assessment-top">
+          <p><strong id="question-index-label">Question 1 of 0</strong></p>
+          <p class="badge">Timer: <span id="assessment-timer">10:00</span></p>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="assessment-progress-bar" style="width: 0%"></div></div>
+
+        <h2 id="question-text">Loading Assessment...</h2>
+
+        <form id="quiz-form" class="mcq-list">
+          <!-- Options injected here -->
+        </form>
+
+        <div class="assessment-actions section-gap-top">
+           <button class="btn btn-primary" id="submit-quiz-btn" type="button">Submit Assessment</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal" id="resultModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <h3>Assessment Result</h3>
+      <p><strong>Score:</strong> <span id="final-score">0 / 0</span></p>
+      <div id="result-summary"></div>
+      <a href="progress.html" class="btn btn-primary">View Progress</a>
+      <button class="btn btn-outline" type="button" data-modal-close>Close</button>
+    </div>
+  </div>
+
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="dashboard.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="progress.html">Progress</a>
+    <a href="learn.html" class="active">Focus</a>
+  </nav>
+
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>

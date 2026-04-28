@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub Course Detail</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="app-page">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="logo" href="../index.html">
+        <svg class="logo-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M4 22 32 10l28 12-28 12L4 22Z" fill="currentColor"/>
+          <path d="M14 29v12c0 7 8 13 18 13s18-6 18-13V29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span>StudyHub</span>
+      </a>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Home</a>
+        <a class="active" href="courses.html">My Courses</a>
+        <a href="courses.html">Learning Paths</a>
+        <a href="progress.html">Progress</a>
+        <a href="certification.html">Certificates</a>
+        <a href="learn.html">Focus Mode</a>
+        <a href="settings.html">Settings</a>
+        <a href="login.html">Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="app-header">
+        <button class="btn btn-outline menu-toggle" type="button" data-sidebar-toggle aria-label="Toggle sidebar">Menu</button>
+        <h1>Course Detail</h1>
+      </header>
+
+      <section class="course-detail-top card">
+        <div class="preview-thumb">Course Preview</div>
+        <div>
+          <h2>Modern JavaScript Essentials</h2>
+          <p>Build strong JavaScript fundamentals with structured modules, real exercises, and assessments.</p>
+          <ul class="meta-list">
+            <li><strong>Instructor:</strong> Arjun Patel</li>
+            <li><strong>Duration:</strong> 6h 20m</li>
+            <li><strong>Level:</strong> Beginner to Intermediate</li>
+          </ul>
+          <a href="learn.html" class="btn btn-primary">Enroll Now</a>
+        </div>
+      </section>
+
+      <section class="section-gap-top">
+        <h3>Course Modules</h3>
+        <div class="accordion">
+          <article class="accordion-item open">
+            <button class="accordion-toggle" type="button">Module 1: JavaScript Foundations</button>
+            <div class="accordion-content">
+              <ul>
+                <li>Introduction to JavaScript</li>
+                <li>Variables and Data Types</li>
+                <li>Functions and Scope</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-toggle" type="button">Module 2: Objects and Arrays</button>
+            <div class="accordion-content">
+              <ul>
+                <li>Object Literals and Methods</li>
+                <li>Array Operations</li>
+                <li>Iterative Patterns</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-toggle" type="button">Module 3: Asynchronous JavaScript</button>
+            <div class="accordion-content">
+              <ul>
+                <li>Promises</li>
+                <li>Async/Await</li>
+                <li>Fetching API Data</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="dashboard.html">Home</a>
+    <a href="courses.html" class="active">Courses</a>
+    <a href="progress.html">Progress</a>
+    <a href="learn.html">Focus</a>
+  </nav>
+
+  <script src="../app.js"></script>
+</body>
+</html>

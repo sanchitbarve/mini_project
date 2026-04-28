@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub Certification</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="app-page">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="logo" href="../index.html">
+        <svg class="logo-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M4 22 32 10l28 12-28 12L4 22Z" fill="currentColor"/>
+          <path d="M14 29v12c0 7 8 13 18 13s18-6 18-13V29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span>StudyHub</span>
+      </a>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Home</a>
+        <a href="courses.html">My Courses</a>
+        <a href="courses.html">Learning Paths</a>
+        <a href="progress.html">Progress</a>
+        <a class="active" href="certification.html">Certificates</a>
+        <a href="learn.html">Focus Mode</a>
+        <a href="settings.html">Settings</a>
+        <a href="login.html">Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="app-header">
+        <button class="btn btn-outline menu-toggle" type="button" data-sidebar-toggle aria-label="Toggle sidebar">Menu</button>
+        <h1>Certification</h1>
+      </header>
+
+      <section class="grid grid-2">
+        <article class="card">
+          <h2>Completed Courses</h2>
+          <ul class="completed-list">
+            <li><span>JavaScript Essentials</span><span class="badge">Completed</span></li>
+            <li><span>SQL for Analytics</span><span class="badge">Completed</span></li>
+            <li><span>Data Structures Basics</span><span class="badge">Completed</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Digital Credential</h2>
+          <p>Verified certificate with unique credential identifier.</p>
+          <p class="verification-badge">Verification Badge: Active</p>
+          <div class="button-row">
+            <button class="btn btn-primary" type="button" data-modal-open="certificateModal">Download Certificate</button>
+            <button class="btn btn-outline" type="button">Share Certificate</button>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal" id="certificateModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <h3>Certificate Ready</h3>
+      <p>Your certificate download has been initiated.</p>
+      <button class="btn btn-primary" type="button" data-modal-close>Close</button>
+    </div>
+  </div>
+
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="dashboard.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="progress.html">Progress</a>
+    <a href="learn.html">Focus</a>
+  </nav>
+
+  <script src="../app.js"></script>
+</body>
+</html>

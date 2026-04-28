@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub Dashboard</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="app-page">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="logo" href="../index.html">
+        <svg class="logo-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M4 22 32 10l28 12-28 12L4 22Z" fill="currentColor"/>
+          <path d="M14 29v12c0 7 8 13 18 13s18-6 18-13V29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span>StudyHub</span>
+      </a>
+      <nav class="sidebar-nav" aria-label="Sidebar navigation">
+        <a class="active" href="dashboard.html">Home</a>
+        <a href="courses.html">My Courses</a>
+        <a href="courses.html">Learning Paths</a>
+        <a href="progress.html">Progress</a>
+        <a href="certification.html">Certificates</a>
+        <a href="learn.html">Focus Mode</a>
+        <a href="settings.html">Settings</a>
+        <a href="login.html">Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="app-header">
+        <button class="btn btn-outline menu-toggle" type="button" data-sidebar-toggle aria-label="Toggle sidebar">Menu</button>
+        <h1>Dashboard</h1>
+      </header>
+
+      <section class="grid grid-3">
+        <article class="card welcome-card">
+          <h2 id="welcome-name">Welcome Back, Aditi</h2>
+          <p>You are 72% closer to your Full Stack Learning Path certification.</p>
+          <a class="btn btn-primary" href="learn.html">Continue Session</a>
+        </article>
+        <article class="card analytics-card">
+          <h3>Current Progress</h3>
+          <p id="modules-completed-text">0 of 6 modules completed</p>
+          <div class="progress-track"><div class="progress-fill" id="overall-progress-bar" data-progress="0"></div></div>
+          <small id="overall-progress-text">0% complete</small>
+        </article>
+        <article class="card analytics-card">
+          <h3>Goal Tracker</h3>
+          <p>Weekly Goal: 10 hours</p>
+          <div class="progress-track"><div class="progress-fill" data-progress="80"></div></div>
+          <small>8 hours logged</small>
+        </article>
+      </section>
+
+      <section class="grid grid-2 section-gap-top">
+        <article class="card">
+          <h3>Continue Watching</h3>
+          <div class="mini-course-list">
+            <a class="mini-course" href="learn.html"><span>Data Structures: Trees</span><span>18 min left</span></a>
+            <a class="mini-course" href="learn.html"><span>JavaScript Closures</span><span>12 min left</span></a>
+            <a class="mini-course" href="learn.html"><span>Operating Systems Intro</span><span>24 min left</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Recommended Courses</h3>
+          <div class="mini-course-list">
+            <a class="mini-course" href="course-detail.html" data-course-name="System Design Mastery"><span>System Design Fundamentals</span><span>Beginner</span></a>
+            <a class="mini-course" href="course-detail.html" data-course-name="SQL Mastery"><span>SQL for Analytics</span><span>Intermediate</span></a>
+            <a class="mini-course" href="course-detail.html" data-course-name="Cloud Mastery"><span>Cloud Basics</span><span>Beginner</span></a>
+          </div>
+        </article>
+      </section>
+
+      <section class="grid grid-2 section-gap-top">
+        <article class="card chart-widget">
+          <h3>Weekly Learning Analytics</h3>
+          <canvas width="560" height="220" data-chart="line" data-values="2,3,2,4,5,4,6" data-labels="Mon,Tue,Wed,Thu,Fri,Sat,Sun"></canvas>
+        </article>
+        <article class="card chart-widget">
+          <h3>Subject Time Split</h3>
+          <canvas width="560" height="220" data-chart="bar" data-values="4,3,2,5" data-labels="Web,DSA,DBMS,Systems"></canvas>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="dashboard.html" class="active">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="progress.html">Progress</a>
+    <a href="learn.html">Focus</a>
+  </nav>
+
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>

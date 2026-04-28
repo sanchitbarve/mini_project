@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub Progress</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="app-page">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="logo" href="../index.html">
+        <svg class="logo-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M4 22 32 10l28 12-28 12L4 22Z" fill="currentColor"/>
+          <path d="M14 29v12c0 7 8 13 18 13s18-6 18-13V29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span>StudyHub</span>
+      </a>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Home</a>
+        <a href="courses.html">My Courses</a>
+        <a href="courses.html">Learning Paths</a>
+        <a class="active" href="progress.html">Progress</a>
+        <a href="certification.html">Certificates</a>
+        <a href="learn.html">Focus Mode</a>
+        <a href="settings.html">Settings</a>
+        <a href="login.html">Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="app-header">
+        <button class="btn btn-outline menu-toggle" type="button" data-sidebar-toggle aria-label="Toggle sidebar">Menu</button>
+        <h1>Progress Tracking</h1>
+      </header>
+
+      <section class="grid grid-4">
+        <article class="card analytics-card"><h3>Overall Completion</h3><p class="stat" id="stat-completion">0%</p></article>
+        <article class="card analytics-card"><h3>Modules Started</h3><p class="stat" id="stat-started">0</p></article>
+        <article class="card analytics-card"><h3>Assessments Mastery</h3><p class="stat" id="stat-mastery">0/6</p></article>
+        <article class="card analytics-card"><h3>Average Score</h3><p class="stat" id="stat-avg">0%</p></article>
+      </section>
+
+      <section class="grid grid-1 section-gap-top">
+        <article class="card">
+          <h3>Module Assessment Performance (Automata)</h3>
+          <div class="table-container">
+            <table class="progress-table">
+              <thead>
+                <tr>
+                  <th>Module</th>
+                  <th>Last Score</th>
+                  <th>Status</th>
+                  <th>Completion Date</th>
+                </tr>
+              </thead>
+              <tbody id="module-progress-body">
+                <!-- Rows injected here -->
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="grid grid-2 section-gap-top">
+        <article class="card chart-widget">
+          <h3>Weekly Study Trend</h3>
+          <canvas width="560" height="220" data-chart="line" data-values="1,2,3,3,4,5" data-labels="W1,W2,W3,W4,W5,W6"></canvas>
+        </article>
+        <article class="card chart-widget">
+          <h3>Activity Heatmap</h3>
+          <canvas width="560" height="220" data-chart="bar" data-values="3,4,5,2,4,6,5" data-labels="Mon,Tue,Wed,Thu,Fri,Sat,Sun"></canvas>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="dashboard.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="progress.html" class="active">Progress</a>
+    <a href="learn.html">Focus</a>
+  </nav>
+
+  <script src="../app.js"></script>
+</body>
+</html>
